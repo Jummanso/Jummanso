@@ -5,6 +5,14 @@
 
 <div align="center">
 
+**[D-Care](https://github.com/DevsDomain/D-Care)**
+
+- **Team Devs Domain (2st semester/2025)**: 🏆 The project was selected as the winner among all projects developed during the 6th semester of the Systems Development and Analysis (DSM) program at FATEC Jacareí, where I served as Scrum Master and Full-Stack Developer. The project aimed to develop a comprehensive digital platform (API, web application, and mobile application) to connect elderly individuals family members with trusted caregivers. The solution focused on safety, efficiency, and social impact, offering professional credential verification (CRM, COREN, CREFITO, etc.), AI-powered educational support, functional assessment (IVCF-20), and on-demand emergency scheduling.The concept was inspired by agile service-matching platforms, with a distinctive focus on humanized care and improving quality of life during the aging process.
+<div align="center">
+
+
+![image](https://github.com/user-attachments/assets/b2f9ef5d-2107-4c07-a46e-ef0ae37f39f2)
+
 **[D-FireTrack](https://github.com/DevsDomain/D-FireTrack)**
 
 - **Team Devs Domain (1st semester/2025)**: 🏆 Project selected as the winner in the competition among all 5th semester DSM course projects at FATEC Jacareí. The challenge was to develop a complete solution (API and web application) capable of automatically mapping burn scars using satellite imagery from the CBERS4, CBERS4A and Amazônia satellites. The system applied Deep Learning techniques and cloud processing to support environmental monitoring, enabling the identification and analysis of areas affected by wildfires in a more efficient and scalable way.
